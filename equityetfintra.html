@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharekhan Brokerage & Tax Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <script src="script.js"></script>
+    <div class="calculator-card">
+      <h1 style="text-align: center;">Sharekhan Brokerage & Tax Calculator</h1>
+      <div>
+        <button class="tab-btn" style="background-color: blue; color: white;" onmouseover="this.style.backgroundColor='grey'" onmouseout="this.style.backgroundColor='blue'" onclick="window.location.href='index.html'">Back to Main Page</button>
+        <h2 style="text-align: center">Equity ETF Intraday</h3>
+      </div>
+      <div class="row total">
+        <div class="results">
+          <div class="input-group"><label for="brokeragePrice">Enter your Brokerage (%)</label><input id="brokeragePrice"></div>
+          <div class="input-group"><label for="quantity">Enter your Quantity</label><input id="quantity" type="number" step="1" oninput="equityetfintracalculation()"></div>
+        </div>
+        <div class="results">
+          <div class="input-group"><label for="buyPrice">Enter your Buy Price</label><input id="buyPrice" type="number" step="0.01" oninput="equityetfintracalculation()"></div>
+          <div class="input-group"><label for="sellPrice">Enter your Sell Price</label><input id="sellPrice" type="number" step="0.01" oninput="equityetfintracalculation()"></div>
+        </div>
+      </div>
+      <div class="row total">
+        <div class="results">
+          <h3 style="text-align: center;">Buy ans Sell Combined Calculation</h3>
+          <div class="row"><span>Brokerage Per Unit (₹)</span><span id="brokperunit">0</span></div>
+          <div class="row"><span>Net Rate Per Unit (₹)</span><span id="netrate">0</span></div>
+          <div class="row"><span>Net Total (Before Levies) (₹)</span><span id="total">0</span></div>
+          <div class="row"><span>Brokerage Amount (₹)</span><span id="brokamount">0</span></div>
+          <div class="row"><span>Taxable Value of Supply (₹)</span><span id="taxvalue">0</span></div>
+          <div class="row"><span>Delivery Transaction Value (₹)</span><span id="deltra">0</span></div>
+          <div class="row"><span>Securities Transaction Tax (₹)</span><span id="stt">0</span></div>
+          <div class="row"><span>CGST (₹)</span><span id="cgst">0</span></div>
+          <div class="row"><span>SGST (₹)</span><span id="sgst">0</span></div>
+          <div class="row"><span>Exchange Transaction Charges (₹)</span><span id="exchangetra">0</span></div>
+          <div class="row"><span>SEBI Turnover Fees (₹)</span><span id="sebi">0</span></div>
+          <div class="row"><span>Stamp Duty (₹)</span><span id="stamp">0</span></div>
+          <div class="row"><span>IPFT Charges (₹)</span><span id="ipft">0</span></div>
+          <div class="row total"><span>Net Amount Payable by Client (₹)</span><span id="netamountpay">0</span></div>
+          <div class="row total" style="border: none;"><span>Net Amount Recievable by Client (₹)</span><span id="netamountrecieve">0</span></div>
+        </div>
+      </div>
+      <h3 style="text-align: center;">Your Profit/Loss Calculation</h3>
+      <div class="row total">
+        <div class="results">
+          <div class="row"><span>Your Profit/Loss Value (₹)</span><span id="pandlvalue">0</span></div>
+          <div class="row"><span>Your Profit/Loss Value (%)</span><span id="pandlpercent">0</span></div>
+        </div>          
+      </div>
+    </div>
+  </body>
+</html>
