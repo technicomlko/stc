@@ -72,6 +72,7 @@ function goldetfintracalculation()
 	document.getElementById('stamp').textContent=stampduty.toFixed(2);
 	document.getElementById('ipft').textContent=ipft.toFixed(2);
 
+	document.getElementById('netamountpay').textContent=netamountpayablebyclient.toFixed(2);
 	document.getElementById('netamountrecieve').textContent=netamountrecievablebyclient.toFixed(2);
 
 // Profit and Loss Calculations.
@@ -244,6 +245,7 @@ function equityetfintracalculation()
 	document.getElementById('stamp').textContent=stampduty.toFixed(2);
 	document.getElementById('ipft').textContent=ipft.toFixed(2);
 
+    document.getElementById('netamountpay').textContent=netamountpayablebyclient.toFixed(2);
 	document.getElementById('netamountrecieve').textContent=netamountrecievablebyclient.toFixed(2);
 
 // Profit and Loss Calculations.
